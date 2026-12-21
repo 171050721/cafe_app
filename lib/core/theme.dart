@@ -38,6 +38,10 @@ class AppTheme {
           color: AppColors.ink,
         ),
       ),
+    navigationBarTheme: const NavigationBarThemeData(
+        backgroundColor: AppColors.bg,
+        indicatorColor: AppColors.pale,
+    ),
       inputDecorationTheme: InputDecorationTheme(
         labelStyle: GoogleFonts.spaceMono(fontSize: 12, color: AppColors.ink),
         enabledBorder: const UnderlineInputBorder(
