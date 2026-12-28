@@ -38,7 +38,7 @@ class AppTheme {
           color: AppColors.ink,
         ),
       ),
-    navigationBarTheme: const NavigationBarThemeData(
+      navigationBarTheme: const NavigationBarThemeData(
         backgroundColor: AppColors.bg,
         indicatorColor: AppColors.pale,
     ),
