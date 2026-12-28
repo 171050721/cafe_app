@@ -1,4 +1,4 @@
-# Café Pre-Order & Loyalty App
+# Cafe Pre-Order & Loyalty App
 
 INFO 4335 Mobile Application Development, Final Group Project (Sem 1, 2026/2027)
 
@@ -22,31 +22,31 @@ INFO 4335 Mobile Application Development, Final Group Project (Sem 1, 2026/2027)
 
 ## 2. Project Title
 
-**Café Pre-Order & Loyalty App**, a mobile app for ordering from a café ahead of time, collecting loyalty stamps, and giving café staff a simple view of the day's business.
+**Cafe Pre-Order & Loyalty App**, a mobile app for ordering from a cafe ahead of time, collecting loyalty stamps, and giving cafe staff a simple view of the day's business.
 
 ## 3. Introduction
 
-**Problem.** Small cafés lose customers at peak hours because ordering happens only at the counter. Queues grow, orders get mixed up, paper stamp cards get lost, and owners have no quick view of how the day is going.
+**Problem.** Cafes near campuses are busiest between classes, when students have only a short break. Ordering at the counter means long queues and rushed orders, so students either wait through their break or skip the cafe. The cafe itself sees the rush but has no record of what sold when, which makes it hard to prepare for the next one.
 
-**Motivation.** A pre-order app lets customers choose and customise their order before arriving. It lets the café manage its menu and orders in one place, and see today's orders, revenue and best-sellers at a glance.
+**Motivation.** A pre-order app lets students choose and customise their drink during class, then collect it when it is ready, so a short break is spent on more meaningful things than queuing. For the cafe, every order becomes a clear digital record, which minimises mistakes at the counter. A stamp card built into the app rewards students who come back, and a simple dashboard shows the owner today's orders, revenue and best-selling items. As a result, the cafe can prepare for the next rush instead of guessing.
 
-**Relevance.** The app falls under the Business / F&B domain. It offers halal-only content and no advertising, in line with the Shariah-compliant requirement.
+**Relevance.** The app falls under the Business / F&B domain in the course guide. It brings together what INFO 4335 teaches: Flutter widgets, forms and named routes, Provider for state management, and Firebase Authentication, Cloud Firestore, Storage and Cloud Messaging. It is also Shariah-compliant, with halal-only content and no advertising, and it divides naturally into four modules so that each team member owns a real part of the work.
 
 ## 4. Objectives
 
 1. Let a user register, log in and log out securely using Firebase Authentication.
-2. Display the café menu by category, loaded from Cloud Firestore, with item images from Firebase Storage.
+2. Display the cafe menu by category, loaded from Cloud Firestore, with item images from Firebase Storage.
 3. Let a user add items to a cart, change quantities, and place an order in under 5 taps from the menu.
 4. Store every order in Firestore and show the user's order history with its status.
 5. Give a loyalty stamp for each completed order, and show progress towards a free drink.
 6. Notify the user when an order is ready, using Firebase Cloud Messaging.
 7. Let an admin add, edit and remove menu items.
-8. Show café staff today's order count, today's revenue, orders by status and the top three items on an admin dashboard.
+8. Show cafe staff today's order count, today's revenue, orders by status and the top three items on an admin dashboard.
 
 ## 5. Target Users
 
-- **Primary:** Café customers (students and working adults) who want to order ahead.
-- **Secondary:** Café staff or owner, who manage the menu, update order status and view the dashboard.
+- **Primary:** Cafe customers (students and working adults) who want to order ahead.
+- **Secondary:** Cafe staff or owner, who manage the menu, update order status and view the dashboard.
 
 ## 6. Features & Functionalities
 
