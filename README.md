@@ -6,19 +6,17 @@ INFO 4335 Mobile Application Development, Final Group Project (Sem 1, 2026/2027)
 
 | Name | Matric No. | Role |
 |---|---|---|
-| Hariz Imran | [matric no.] | Team lead: app foundation, authentication, admin dashboard |
-| [Member 2] | [matric no.] | Menu module: browsing, admin menu management, image upload |
-| [Member 3] | [matric no.] | Cart and orders module |
-| [Member 4] | [matric no.] | Loyalty and notifications module |
+| Hariz Imran Bin Muhammad Hanafis | 2316687 | Team lead: app foundation, authentication, admin dashboard |
+| Muhammad Waqiuddin Aqhar Bin Mohd Yatim| 2314937| Menu and loyalty modules: browsing, admin menu management, image upload, stamp card |
+| [Member 3] | [matric no.] | Cart, orders and notifications: staff order queue and the "order ready" push |
 
 ### Task Division
 
 | Member | Folder owned | Responsibilities | Firebase services |
 |---|---|---|---|
-| Hariz Imran | `lib/core/`, `lib/features/auth/`, `lib/features/home/`, `lib/features/dashboard/` | Theme, named routes, Provider setup, login, register, logout, bottom navigation, admin dashboard (today's orders, revenue, status counts, top items) | Authentication, Firestore |
-| [Member 2] | `lib/features/menu/` | Menu list and categories, item details, admin add/edit/delete, image upload | Firestore, Storage |
-| [Member 3] | `lib/features/cart_orders/` | Cart, checkout, order placement, order history, order status | Firestore |
-| [Member 4] | `lib/features/loyalty_notifications/` | Stamp card, rewards, "order ready" push notifications | Firestore, Cloud Messaging |
+| Hariz Imran | `lib/core/`, `lib/features/auth/`, `lib/features/home/`, `lib/features/dashboard/` | Theme, named routes, Provider setup, login, register, logout, user roles, bottom navigation, admin dashboard (today's orders, revenue, status counts, top items) | Authentication, Firestore |
+| [Member 2] | `lib/features/menu/`, `lib/features/loyalty_notifications/loyalty_screen` | Menu list and categories, item details, admin add/edit/delete, image upload, stamp card and rewards | Firestore, Storage |
+| [Member 3] | `lib/features/cart_orders/`, `lib/features/loyalty_notifications/notification_service`, `functions/` | Cart, checkout, order placement, order history, staff order queue (mark orders ready or completed), saving each device's FCM token, Cloud Function that sends the "order ready" push notification | Firestore, Cloud Messaging, Cloud Functions |
 
 ## 2. Project Title
 
