@@ -8,7 +8,7 @@ INFO 4335 Mobile Application Development, Final Group Project (Sem 1, 2026/2027)
 |---|---|---|
 | Hariz Imran Bin Muhammad Hanafis | 2316687 | Team lead: app foundation, authentication, admin dashboard |
 | Muhammad Waqiuddin Aqhar Bin Mohd Yatim| 2314937| Menu and loyalty modules: browsing, admin menu management, image upload, stamp card |
-| [Member 3] | [matric no.] | Cart, orders and notifications: staff order queue and the "order ready" push |
+| [Muhammad Nabil Hamizan bin Maruwan] | [2318323] | Cart, orders and notifications: staff order queue and the "order ready" push |
 
 ### Task Division
 
